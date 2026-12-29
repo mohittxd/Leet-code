@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mohittxd/Leet-code/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/mohittxd/Leet-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/mohittxd/Leet-code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/mohittxd/Leet-code/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/mohittxd/Leet-code/tree/master/0018-4sum) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/mohittxd/Leet-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0095-unique-binary-search-trees-ii](https://github.com/mohittxd/Leet-code/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/mohittxd/Leet-code/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/mohittxd/Leet-code/tree/master/0098-validate-binary-search-tree) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/mohittxd/Leet-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0912-sort-an-array](https://github.com/mohittxd/Leet-code/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
